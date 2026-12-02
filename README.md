@@ -28,7 +28,8 @@ src/main/java/cl/udec/gusteau/
 │   └── EstadoPublicacion.java (enum)
 └── demo/
     └── Main.java    Ejecuta los dos escenarios y las validaciones
-modelos/             Imágenes PNG de todos los diagramas
+modelos/             Fuentes draw.io de todos los diagramas
+modelos-jpg/         Imágenes JPG exportadas de cada diagrama
 ```
 
 ## Cómo compilar y ejecutar
