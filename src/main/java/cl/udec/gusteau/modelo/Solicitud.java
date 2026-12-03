@@ -23,7 +23,7 @@ public class Solicitud extends Publicacion {
         this.donatario = donatario;
         this.modalidadEntrega = modalidad;
         this.observacion = observacion;
-        this.urgencia = new Urgencia(horaLimite, ahora); // crear(horaLimite, ahora)
+        this.urgencia = new Urgencia(horaLimite, ahora); // «create» Urgencia(horaLimite, ahora)
     }
 
     /**

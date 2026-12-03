@@ -24,7 +24,7 @@ public class Donatario extends Organizacion {
     public Solicitud publicarSolicitud(List<LineaAlimento> alimentos, ModalidadEntrega modalidad,
                                        LocalDateTime horaLimite, String observacion,
                                        LocalDateTime ahora) {
-        Solicitud s = new Solicitud(this, modalidad, horaLimite, observacion, ahora); // crear(d, ...)
+        Solicitud s = new Solicitud(this, modalidad, horaLimite, observacion, ahora); // «create» Solicitud(d, ...)
         for (LineaAlimento l : alimentos) {                                            // loop
             s.agregarItem(l.tipo(), l.cantidad(), l.unidad());
         }

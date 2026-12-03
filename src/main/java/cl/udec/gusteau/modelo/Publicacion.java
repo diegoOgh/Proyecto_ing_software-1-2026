@@ -22,7 +22,7 @@ public abstract class Publicacion {
 
     /** Pasos 3-4 de CU-03. La parte se crea solo dentro del todo (composición). */
     public void agregarItem(String tipo, double cantidad, String unidad) {
-        ItemAlimento i = new ItemAlimento(tipo, cantidad, unidad); // crear(tipo, cantidad, unidad)
+        ItemAlimento i = new ItemAlimento(tipo, cantidad, unidad); // «create» ItemAlimento(tipo, cantidad, unidad)
         items.add(i);                                              // agregar(i)
     }
 
